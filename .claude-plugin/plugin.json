@@ -1,0 +1,11 @@
+{
+  "name": "4t-office-app-toolkit",
+  "version": "1.0.0",
+  "description": "Bộ skill và agent giúp tự phát triển ứng dụng văn phòng offline bằng Python (tkinter, SQLite, Excel): quy trình, kiểm thử giao diện, đóng gói Windows, rà soát an toàn thông tin, chuẩn bị đăng GitHub.",
+  "author": {
+    "name": "4T",
+    "url": "https://www.facebook.com/share/18sAoTLhrL/?mibextid=wwXIfr"
+  },
+  "license": "MIT",
+  "keywords": ["python", "tkinter", "pyinstaller", "sqlite", "excel", "offline", "windows"]
+}
