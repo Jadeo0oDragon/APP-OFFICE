@@ -1,0 +1,6 @@
+# Thư viện chạy ứng dụng (không có thư viện mạng)
+openpyxl>=3.1,<4
+xlsxwriter>=3.2,<4
+# Chỉ dùng khi đóng gói .exe (giai đoạn 6):
+# pyinstaller>=6
+# tkinter, sqlite3 đi kèm Python

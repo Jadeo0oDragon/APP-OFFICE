@@ -1,0 +1,20 @@
+# Cấu hình mẫu 1: Ma trận danh mục × đơn vị (thay cho sheet "Thực lực tổng").
+# File Excel mẫu (định dạng, tiêu đề) đặt cạnh file này: mau_ma_tran.xlsx
+ten: Ma trận thực lực theo đơn vị
+phien_ban: 1
+file_mau: mau_ma_tran.xlsx
+sheet: Thuc luc tong
+pham_vi_ho_tro: [xa, phong, ca_hai]
+dong_bat_dau: 6
+cot_bat_dau_du_lieu: D
+hang:                       # mỗi hàng = 1 nút của cây danh mục
+  nguon: cay_danh_muc       # sinh dòng từ cây, đúng thứ tự thu_tu
+  cot_ma: A
+  cot_ten: B
+  cot_don_vi_tinh: C
+cot_don_vi:                 # sinh 1 cột cho mỗi đơn vị theo thu_tu
+  nguon: don_vi
+  tieu_de: ten
+  gia_tri: kiem_ke          # chỉ số lấy vào ô
+  tong_nhom: nhom_dia_ban   # chèn cột tổng cho mỗi nhóm địa bàn
+cot_tong_toan_bo: true

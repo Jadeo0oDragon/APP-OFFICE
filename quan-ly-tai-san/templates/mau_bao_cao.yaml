@@ -1,0 +1,25 @@
+# Cấu hình mẫu 2: Báo cáo thực lực (thay cho sheet "Mẫu BC").
+# Một dòng báo cáo có thể gộp nhiều danh mục (nhom_danh_muc).
+ten: Báo cáo thực lực, định mức, chất lượng
+phien_ban: 1
+file_mau: mau_bao_cao.xlsx
+sheet: Mau BC
+pham_vi_ho_tro: [xa, phong, ca_hai]
+tham_so_dau_mau:            # ô tiêu đề lấy từ căn cứ định mức (giá trị nhập trong app)
+  - {o: C4, can_cu: so_don_vi}
+  - {o: C5, can_cu: so_don_vi_dac_thu}
+  - {o: C6, can_cu: quan_so}
+dong_bat_dau: 9
+cot:
+  ma:            A
+  ten:           B
+  da_cap:        {cot: D, chi_so: kiem_ke}               # Tổng số đã cấp
+  dinh_muc:      {cot: E, chi_so: dinh_muc}
+  thua_thieu:    {cot: F, cong_thuc: "da_cap - dinh_muc"}
+  tot:           {cot: G, chi_so: chat_luong.TOT}
+  trung_binh:    {cot: H, chi_so: chat_luong.TB}
+  qua_nien_han:  {cot: I, chi_so: chat_luong.QN_HH}
+  chua_phan_loai: {cot: J, cong_thuc: "da_cap - tot - trung_binh - qua_nien_han"}
+dong:
+  - {ten: "Dòng ví dụ gộp nhiều danh mục", nhom_danh_muc: [KEY_1, KEY_2, KEY_3]}
+  # danh sách dòng thật khai báo khi nhận mẫu báo cáo (xóa dữ liệu thật và thông tin cá nhân)

@@ -1,0 +1,21 @@
+# Cấu hình mẫu 3: Bảng bản ghi nhập (xuất/nhập Excel, thay cho sheet "Nhap du lieu TS").
+ten: Bảng bản ghi nhập liệu
+phien_ban: 1
+file_mau: mau_bang_nhap.xlsx
+sheet: Nhap du lieu TS
+dong_bat_dau: 2
+cot:
+  - {cot: A, truong: stt, tieu_de: "Số TT"}
+  - {cot: B, truong: ma_don_vi, tieu_de: "Đơn vị", chon_tu: don_vi}
+  - {cot: C, truong: key_danh_muc, tieu_de: "Danh mục", chon_tu: danh_muc_la}
+  - {cot: D, truong: sl_quan_ly, tieu_de: "SL quản lý", kieu: so_nguyen_khong_am}
+  - {cot: E, truong: sl_kiem_ke, tieu_de: "SL kiểm kê", kieu: so_nguyen_khong_am}
+  - {cot: F, truong: nguyen_gia_don_vi, tieu_de: "Nguyên giá (đơn giá)"}
+  - {cot: G, truong: tinh_trang, tieu_de: "Tình trạng", chon_tu: danh_sach_chon.tinh_trang}
+  - {cot: H, truong: nam_san_xuat, tieu_de: "Năm sản xuất"}
+  - {cot: I, truong: nam_su_dung, tieu_de: "Năm sử dụng"}
+  - {cot: J, truong: ngay_nhap, tieu_de: "Ngày nhập liệu"}
+kiem_tra:                   # quy tắc kiểm tra khi nhập Excel
+  - lech_danh_muc_khong_la: tu_choi
+  - ten_don_vi_khong_khop: tu_choi
+  - tinh_trang_thieu: mac_dinh_chua_phan_loai

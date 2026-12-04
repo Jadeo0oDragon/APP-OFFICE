@@ -21,9 +21,17 @@ Tác giả: 4T. Liên kết: https://www.facebook.com/share/18sAoTLhrL/?mibextid
 
 Sao chép kho này vào thư mục plugin của Claude Code, hoặc chép riêng từng thư mục trong `skills/` và file trong `agents/` vào thư mục cấu hình Claude của bạn.
 
+## Ứng dụng mẫu: Quản lý theo dõi tài sản (V1.1.0)
+
+Thư mục `quan-ly-tai-san/`: ứng dụng desktop Windows chạy offline (Python, tkinter, SQLite, Excel) để nhập số liệu tài sản, tổng hợp theo cây danh mục × đơn vị, đối chiếu kiểm kê – quản lý và xuất báo cáo Excel. Bản phổ thông, chỉ dùng dữ liệu giả lập kèm theo.
+
+- Chạy thử từ mã nguồn: `pip install -r requirements.txt` rồi `python chay_ung_dung.py` (trong thư mục `quan-ly-tai-san`).
+- Đóng gói `.exe`: chạy `dong_goi.bat` trên Windows có Python. Xem `docs/HUONG_DAN_CAI_DAT.md`.
+- Kiểm thử: `PYTHONPATH=src python -m pytest -q`.
+
 ## Phạm vi và giới hạn
 
-- Đây là tài liệu hướng dẫn, không phải ứng dụng hoàn chỉnh; không chứa mã nguồn hay dữ liệu của ứng dụng nào.
+- Kho gồm tài liệu hướng dẫn (skill, agent) và một ứng dụng mẫu; không chứa dữ liệu thật của bất kỳ đơn vị nào.
 - Người dùng tự chịu trách nhiệm về dữ liệu mình nhập và cách sử dụng công cụ do mình xây dựng, cũng như tuân thủ quy định của nơi mình công tác.
 - Chưa kiểm chứng trên mọi máy: phản ứng của phần mềm diệt virus và SmartScreen với file `.exe` đóng gói; hãy tự thử.
 

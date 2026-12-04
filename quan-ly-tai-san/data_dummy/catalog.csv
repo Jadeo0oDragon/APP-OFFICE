@@ -1,0 +1,58 @@
+﻿key,parent_key,ma_hien_thi,ten,la_la,thu_tu,don_vi_tinh
+NA,,A,Nhóm giả A,0,1,
+NA-I,NA,I,Mục giả A.I,0,2,
+NA-I-1,NA-I,1,Loại giả A.I.1,0,3,
+NA-I-1-1,NA-I-1,1.1,Vật tư giả dùng chung (nhóm A),1,4,Cái
+NA-I-1-2,NA-I-1,1.2,Tài sản giả AI12,1,5,Bộ
+NA-I-1-3,NA-I-1,1.3,Tài sản giả AI13,1,6,Chiếc
+NA-I-2,NA-I,2,Loại giả A.I.2,0,7,
+NA-I-2-1,NA-I-2,2.1,Tài sản giả AI21,1,8,Cái
+NA-I-2-2,NA-I-2,2.2,Tài sản giả AI22,1,9,Bộ
+NA-I-2-3,NA-I-2,2.3,Tài sản giả AI23,1,10,Chiếc
+NA-II,NA,II,Mục giả A.II,0,11,
+NA-II-1,NA-II,1,Loại giả A.II.1,0,12,
+NA-II-1-1,NA-II-1,1.1,Tài sản giả AII11,1,13,Cái
+NA-II-1-2,NA-II-1,1.2,Tài sản giả AII12,1,14,Bộ
+NA-II-1-3,NA-II-1,1.3,Tài sản giả AII13,1,15,Chiếc
+NA-II-2,NA-II,2,Loại giả A.II.2,0,16,
+NA-II-2-1,NA-II-2,2.1,Tài sản giả AII21,1,17,Cái
+NA-II-2-2,NA-II-2,2.2,Tài sản giả AII22,1,18,Bộ
+NA-II-2-3,NA-II-2,2.3,Tài sản giả AII23,1,19,Chiếc
+NB,,B,Nhóm giả B,0,20,
+NB-I,NB,I,Mục giả B.I,0,21,
+NB-I-1,NB-I,1,Loại giả B.I.1,0,22,
+NB-I-1-1,NB-I-1,1.1,Vật tư giả dùng chung (nhóm B),1,23,Cái
+NB-I-1-2,NB-I-1,1.2,Tài sản giả BI12,1,24,Bộ
+NB-I-1-3,NB-I-1,1.3,Tài sản giả BI13,1,25,Chiếc
+NB-I-2,NB-I,2,Loại giả B.I.2,0,26,
+NB-I-2-1,NB-I-2,2.1,Tài sản giả BI21,1,27,Cái
+NB-I-2-2,NB-I-2,2.2,Tài sản giả BI22,1,28,Bộ
+NB-I-2-3,NB-I-2,2.3,Tài sản giả BI23,1,29,Chiếc
+NB-II,NB,II,Mục giả B.II,0,30,
+NB-II-1,NB-II,1,Loại giả B.II.1,0,31,
+NB-II-1-1,NB-II-1,1.1,Tài sản giả BII11,1,32,Cái
+NB-II-1-2,NB-II-1,1.2,Tài sản giả BII12,1,33,Bộ
+NB-II-1-3,NB-II-1,1.3,Tài sản giả BII13,1,34,Chiếc
+NB-II-2,NB-II,2,Loại giả B.II.2,0,35,
+NB-II-2-1,NB-II-2,2.1,Tài sản giả BII21,1,36,Cái
+NB-II-2-2,NB-II-2,2.2,Tài sản giả BII22,1,37,Bộ
+NB-II-2-3,NB-II-2,2.3,Tài sản giả BII23,1,38,Chiếc
+NC,,C,Nhóm giả C,0,39,
+NC-I,NC,I,Mục giả C.I,0,40,
+NC-I-1,NC-I,1,Loại giả C.I.1,0,41,
+NC-I-1-1,NC-I-1,1.1,Tài sản giả CI11,1,42,Cái
+NC-I-1-2,NC-I-1,1.2,Tài sản giả CI12,1,43,Bộ
+NC-I-1-3,NC-I-1,1.3,Tài sản giả CI13,1,44,Chiếc
+NC-I-2,NC-I,2,Loại giả C.I.2,0,45,
+NC-I-2-1,NC-I-2,2.1,Tài sản giả CI21,1,46,Cái
+NC-I-2-2,NC-I-2,2.2,Tài sản giả CI22,1,47,Bộ
+NC-I-2-3,NC-I-2,2.3,Tài sản giả CI23,1,48,Chiếc
+NC-II,NC,II,Mục giả C.II,0,49,
+NC-II-1,NC-II,1,Loại giả C.II.1,0,50,
+NC-II-1-1,NC-II-1,1.1,Tài sản giả CII11,1,51,Cái
+NC-II-1-2,NC-II-1,1.2,Tài sản giả CII12,1,52,Bộ
+NC-II-1-3,NC-II-1,1.3,Tài sản giả CII13,1,53,Chiếc
+NC-II-2,NC-II,2,Loại giả C.II.2,0,54,
+NC-II-2-1,NC-II-2,2.1,Tài sản giả CII21,1,55,Cái
+NC-II-2-2,NC-II-2,2.2,Tài sản giả CII22,1,56,Bộ
+NC-II-2-3,NC-II-2,2.3,Tài sản giả CII23,1,57,Chiếc

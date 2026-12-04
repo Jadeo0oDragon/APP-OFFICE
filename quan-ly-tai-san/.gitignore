@@ -1,0 +1,10 @@
+*.db
+*.db-wal
+*.db-shm
+__pycache__/
+.pytest_cache/
+dist/
+build/
+# Dữ liệu thật & mẫu báo cáo thật: không đưa vào repo
+templates/*.xlsx
+real_data/
